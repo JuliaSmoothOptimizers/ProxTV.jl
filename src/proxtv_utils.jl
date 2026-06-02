@@ -1066,7 +1066,7 @@ function prox!(y::AbstractArray, h::NormTVp, q::AbstractArray, ν::Real)
     )
 
     # Statistiques : ajout des itérations effectuées
-    context.last_prox_iters = Int64(info[1])
+    h.context.last_prox_iters = Int64(info[1])
     h.context.prox_stats[3] += Int64(info[1])
 
     return y
