@@ -622,7 +622,7 @@ function prox!(y::AbstractArray, h::NormLp, q::AbstractArray, ν::Real)
     )
 
     # add the number of iterations in prox to the context object
-    context.last_prox_iters = Int64(info[1])
+    h.context.last_prox_iters = Int64(info[1])
     h.context.prox_stats[3] += Int64(info[1])
 
     return y
