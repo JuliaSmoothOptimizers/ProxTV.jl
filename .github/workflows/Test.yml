@@ -22,11 +22,11 @@ jobs:
       fail-fast: false
       matrix:
         version:
-          - "1.9"
+          - "lts"
           - "1"
         os:
           - ubuntu-latest
-          - macOS-latest
+          - macos-26-intel
           #- windows-latest
         arch:
           - x64
